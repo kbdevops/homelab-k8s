@@ -14,8 +14,8 @@ This skill provides a standardized, automated workflow for downloading media whi
 4. **Cleanup**: Always delete the original torrent and files from qBittorrent once the file has been imported to the final library folder (e.g., `/home/obiwan/movies/`).
 
 ## Credentials & Endpoints
-- **Radarr**: `http://radarr.media.svc.cluster.local:7878` (API Key: `fdd37144015d40b18a12bab9b000434b`)
-- **Prowlarr**: `http://prowlarr.media.svc.cluster.local:9696` (API Key: `4e15b52c12134a65aac2ad3e58b92935`)
+- **Radarr**: `http://radarr.media.svc.cluster.local:7878` (API Key: see k8s secret)
+- **Prowlarr**: `http://prowlarr.media.svc.cluster.local:9696` (API Key: see k8s secret)
 - **qBittorrent**: `http://qbittorrent.media.svc.cluster.local:8080` (API Key: N/A - uses local auth or no-auth)
 
 ## Standardized Steps
