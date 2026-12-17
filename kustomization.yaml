@@ -9,16 +9,3 @@ resources:
   - application-adguard.yaml
   - base/worthly
 
-patches:
-  - target:
-      version: v1
-      kind: Secret
-      name: argocd-secret
-      namespace: argocd
-    patch: |-
-      - op: replace
-        path: /data/admin.password
-        value: JDJhJDEwJHk2MHBJSW40N3JBNzk2RTdmNXdPemUyVnNuZlBtc3FqSUFuMTlqMm5rYTNVPVRuRzQ5TXZT
-      - op: replace
-        path: /data/admin.passwordMtime
-        value: MjAyNi0wNS0yNFQwMDowNjowMFo=
